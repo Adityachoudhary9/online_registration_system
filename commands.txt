@@ -1,0 +1,12 @@
+
+
+composer create-project laravel/laravel myapp12 "12.*"
+
+cd myapp12
+
+php artisan -v
+
+php artisan key:generate
+
+php artisan make:model CandidateRegistration -m
+
